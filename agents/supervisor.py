@@ -1,8 +1,12 @@
 import os
+
+from dotenv import load_dotenv
 from langchain_ollama import ChatOllama
+
 from graph.schemas import SupervisorDecision
 from graph.state import PatientCareState
-from dotenv import load_dotenv
+from llm_factory import get_llm
+
 load_dotenv()
 
 # ---------------------------------------------------------
@@ -14,17 +18,9 @@ load_dotenv()
 # 3. Initialize LLM
 # ---------------------------------------------------------
 
-llm = ChatOllama(
-    model="llama3.2",
-    base_url="http://localhost:11434",  # Connects directly to the hidden running background engine
-    temperature=0
-)
 
-# Keep the standard json_schema structured configuration active
-structured_llm = llm.with_structured_output(
-    SupervisorDecision,
-    method="json_schema"
-)
+llm = get_llm(temperature=0)
+structured_llm = llm.with_structured_output(SupervisorDecision)
 
 
 # ---------------------------------------------------------

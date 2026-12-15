@@ -4,7 +4,7 @@ from agents.supervisor import supervisor_agent
 def test_lab_routing():
 
     state = {
-        "patient_id": "P001",
+        "patient_id": "P1001",
         "query": "Show me my latest blood test results"
     }
 
@@ -16,7 +16,7 @@ def test_lab_routing():
 def test_appointment_routing():
 
     state = {
-        "patient_id": "P001",
+        "patient_id": "P1001",
         "query": "When is my next appointment?"
     }
 
@@ -28,7 +28,7 @@ def test_appointment_routing():
 def test_multiple_agents():
 
     state = {
-        "patient_id": "P001",
+        "patient_id": "P1001",
         "query": "Show my blood test and upcoming appointment"
     }
 

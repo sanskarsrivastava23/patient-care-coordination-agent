@@ -28,7 +28,7 @@
     "frequency": "once daily"
   },
   {
-    "patient_id": "P003",
+    "patient_id": "P1003",
     "patient_name": "Amit Kumar",
     "name": "Metformin",
     "dose": "1000 mg",

@@ -1,12 +1,7 @@
 .env
 venv/
-__pycache__/
-.pytest_cache/
-data/patient_chroma_store/
+.venv/
 __pycache__/
 *.py[cod]
-.pytest_tmp/
 .pytest_cache/
-.venv/
-venv/
-.env
+data/patient_chroma_store/

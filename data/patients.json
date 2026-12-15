@@ -1,7 +1,7 @@
 [
   {
     "patient_id": "P1001",
-    "name": "John Doe",
+    "name": "Rahul Sharma",
     "age": 45,
     "gender": "Male",
     "blood_group": "O+",
@@ -10,7 +10,7 @@
   },
   {
     "patient_id": "P1002",
-    "name": "Jane Smith",
+    "name": "Priya Das",
     "age": 32,
     "gender": "Female",
     "blood_group": "A+",
@@ -19,7 +19,7 @@
   },
   {
     "patient_id": "P1003",
-    "name": "Robert Johnson",
+    "name": "Amit Kumar",
     "age": 58,
     "gender": "Male",
     "blood_group": "B+",

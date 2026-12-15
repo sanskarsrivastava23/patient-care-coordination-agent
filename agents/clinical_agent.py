@@ -6,20 +6,18 @@ def clinical_agent(state):
         "medications": []
     }
     '''
-import os
 import json
+import os
 from pathlib import Path
 
 from dotenv import load_dotenv
-
-from langchain_google_genai import GoogleGenerativeAIEmbeddings
-from langchain_community.document_loaders import DirectoryLoader, TextLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
+from langchain_community.document_loaders import DirectoryLoader, TextLoader
+from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from tools.lab_tools import get_patient_labs
 from tools.medication_tools import get_current_medications
-
 
 load_dotenv()
 
@@ -30,9 +28,7 @@ CHROMA_DIR = ROOT / "chroma_store"
 
 def get_guideline_retriever():
 
-    embeddings = GoogleGenerativeAIEmbeddings(
-        model="gemini-embedding-001"
-    )
+    embeddings = FastEmbedEmbeddings(model_name="BAAI/bge-small-en-v1.5")
 
     if CHROMA_DIR.exists():
 

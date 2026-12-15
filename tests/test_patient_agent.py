@@ -1,11 +1,6 @@
 from agents.patient_agent import patient_agent
-
-from tools.patient_tools import (
-    get_patient_profile,
-    get_patient_history,
-    get_patient_visits,
-)
-
+from tools.patient_tools import (get_patient_history, get_patient_profile,
+                                 get_patient_visits)
 
 # -----------------------------
 # Patient Tool Tests
@@ -16,7 +11,7 @@ def test_get_patient_profile():
     result = get_patient_profile("P1001")
 
     assert result["patient_id"] == "P1001"
-    assert result["name"] == "John Doe"
+    assert result["name"] == "Rahul Sharma"
 
 
 def test_get_patient_history():
@@ -55,7 +50,7 @@ def test_valid_patient():
         "query": "Tell me about this patient"
     })
 
-    assert result["patient_info"]["name"] == "John Doe"
+    assert result["patient_info"]["name"] == "Rahul Sharma"
 
 
 def test_patient_history():
